@@ -1,15 +1,13 @@
-# doom_fx
+# doomfx
 
 So I have made hand-gesture effects for your webcam, written in Python. 
 and now if you hold up an open palm, glowing circles bloom on it!! 
 Make an "L" with both hands and a panel opens between your thumbs and index fingers, 
 showing whatever picture or video you give it. (it comes with the clip I made, and you can swap in your own)
 
-Inspired by Avengers: Doomsday coming out! If you found this through my Instagram video, this is the code
-behind the hand effects. It's an unofficial fan project, not affiliated with Marvel or Disney.
 
 I built this for a video where the panel plays a clip I made, but it works with anything:
-a drawing, a looping animation, a clip from your own project.
+a drawing, a looping animation, a clip from your own project!! 
 
 Everything you see is drawn in code. The only machine learning in here is Google's
 [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) hand model,
@@ -50,7 +48,7 @@ works offline.
 
 ## Run it
 
-Live, from your webcam/inbuilt camera (the panel plays `assets/doom_panel.mp4`):
+Live, from your webcam/inbuilt camera (the panel plays the default video `assets/doom_panel.mp4`):
 
 ```bash
 python3 hand_fx/hand_fx.py --live
