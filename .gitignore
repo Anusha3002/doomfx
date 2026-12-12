@@ -1,0 +1,24 @@
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# the hand model downloads itself on first run
+hand_fx/models/*.task
+hand_fx/models/*.part
+
+# your own art, footage and results stay on your machine
+assets/*
+!assets/README.md
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# ...except the panel clip that ships with the project
+!assets/doom_panel.mp4
+
+# mac
+.DS_Store
